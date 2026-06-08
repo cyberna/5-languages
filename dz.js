@@ -8,7 +8,11 @@ switch(lang) {
     case "china":
         console.log("Nihao");
         break;
+    case "turkey":
+        console.log("Merhaba");
+        break;
     default:
         console.log("Мы такого языка не знаем");
         break
 }
+
